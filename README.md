@@ -1,187 +1,41 @@
-# Hi, I'm Agung 👋
+# Hi, I'm Agung
 
-### SQL & Database Specialist | Database Performance | Backend Development
+**SQL & Data Developer | Oracle PL/SQL, PostgreSQL, ETL & Backend Development**
 
-I help businesses and development teams build, optimize, troubleshoot, and maintain SQL databases.
+I work where databases and applications meet. My background includes building data-driven applications and dashboards, developing REST APIs, writing PL/SQL, tuning SQL queries, and maintaining ETL workflows.
 
-My main focus is database performance, SQL query optimization, database design, migration, and backend data solutions.
+I enjoy figuring out why a query is slow, why two datasets don't match, or how to make a reporting process more reliable. I'm also exploring AI evaluation, with a particular interest in verifying generated SQL and improving annotation quality.
 
----
+## What I work with
 
-## 🧑‍💻 About Me
+| Area | Technologies and skills |
+| --- | --- |
+| Databases | Oracle, PostgreSQL; familiarity with MySQL and MongoDB |
+| SQL & performance | PL/SQL, complex queries, execution plans, indexing, query tuning |
+| Data engineering | Pentaho, Talend, IBM DataStage, ETL, data mapping, migration, validation and reconciliation |
+| Application development | Java, Spring Boot, AngularJS, JHipster, REST APIs, database-backed dashboards |
+| AI evaluation (current practice) | Label Studio, SQL response evaluation, annotation quality control, evaluation rubrics and Python |
 
-I'm an IT professional with hands-on experience working with databases, SQL, ETL, and backend/web development.
+## Portfolio projects
 
-I enjoy solving database problems that impact application performance, data reliability, and system scalability.
+I'm building three practical case studies using synthetic data. They are currently undergoing final validation.
 
-My areas of interest include:
+- **Oracle SQL & PL/SQL Performance Tuning** — A retail transaction dataset, ten query-rewrite cases, index strategies, execution plans and bulk PL/SQL processing. Portable semantic checks have passed; Oracle performance measurement is pending.
+- **SQL Response Evaluation Benchmark** — One hundred SQL tasks with reference queries, expected results and an evaluation rubric. The reference results have been checked against a portable database fixture; Oracle and real model evaluation are pending.
+- **Annotation Quality Control** — An Indonesian sentiment classification dataset with 300 synthetic examples, a Label Studio interface and Python validation tools for detecting labeling and export errors. Automated checks have passed on deliberately injected defects.
 
-* SQL Query Optimization
-* Database Performance Tuning
-* Database Design
-* Database Troubleshooting
-* Database Migration
-* ETL & Data Processing
-* Backend Development
-* Data Analysis
+These are independent, AI-assisted portfolio projects, not client deliverables. No confidential production data is used. I'll add repository links once the final checks are complete.
 
----
+## Projects I'm interested in
 
-## 🛠️ Technical Skills
+- SQL query development, reporting and query optimization
+- Data validation, reconciliation, migration and ETL
+- REST API development and database-backed applications
+- SQL response evaluation and annotation quality assurance
 
-### Database
+## Let's connect
 
-* PostgreSQL
-* Oracle Database
-* MySQL
-* MongoDB
+I'm interested in clearly scoped remote and freelance projects where I can apply my database and software development experience.
 
-### SQL & Performance
-
-* SQL Query Development
-* Query Optimization
-* EXPLAIN / Execution Plan Analysis
-* Index Optimization
-* Database Performance Tuning
-* SQL Troubleshooting
-* Database Design
-* Data Modeling
-
-### Data & ETL
-
-* ETL
-* Data Migration
-* Data Validation
-* Data Transformation
-* Talend
-
-### Development
-
-* Java
-* Backend Development
-* Web Development
-* REST API
-* Database-driven Applications
-
----
-
-## 📂 Featured Projects
-
-### 1. SQL Query Performance Optimization
-
-PostgreSQL performance tuning case study demonstrating:
-
-* Slow query analysis
-* EXPLAIN ANALYZE
-* Execution plan analysis
-* Query optimization
-* Index optimization
-* Before vs. after performance comparison
-
-🔗 [View Project Repository](#)
-
----
-
-### 2. E-Commerce Database Design
-
-Relational database design for an e-commerce application.
-
-Demonstrates:
-
-* Database normalization
-* ERD
-* Primary & Foreign Keys
-* Constraints
-* Indexing
-* Relational data modeling
-* SQL reporting queries
-
-🔗 [View Project Repository](#)
-
----
-
-### 3. MySQL to PostgreSQL Database Migration
-
-End-to-end database migration case study.
-
-Demonstrates:
-
-* Schema analysis
-* Data type mapping
-* Schema migration
-* Data migration
-* Data validation
-* Row count validation
-* Migration verification
-
-🔗 [View Project Repository](#)
-
----
-
-## 📊 What I Can Help With
-
-### SQL
-
-* Fix slow SQL queries
-* Write complex SQL queries
-* Optimize existing queries
-* Analyze execution plans
-* Improve database performance
-
-### Database
-
-* Database design
-* Database optimization
-* Database troubleshooting
-* Database migration
-* Index optimization
-* Data validation
-
-### Data
-
-* ETL development
-* Data transformation
-* Data cleaning
-* SQL-based reporting
-
-### Backend
-
-* Database-driven applications
-* Backend development
-* REST API integration
-* SQL database integration
-
----
-
-## 🎯 Current Focus
-
-I'm currently building practical database engineering projects focused on:
-
-* SQL Performance Optimization
-* PostgreSQL
-* Database Architecture
-* Data Engineering
-* Database Migration
-* Backend Development
-
----
-
-## 📫 Let's Connect
-
-If you need help with SQL, database performance, database design, migration, or backend development, feel free to reach out.
-
-* 💼 Upwork: [Your Upwork Profile](#)
-* 💼 LinkedIn: [https://www.linkedin.com/in/agung-aribowo-b24a8bb7/?isSelfProfile=true]
-* 📧 Email: [agung.aribowo@gmail.com](mailto:agung.aribowo@gmail.com)
-
----
-
-## ⚠️ Portfolio Disclaimer
-
-Projects in this profile may use synthetic or demonstration data.
-
-No confidential production data is included.
-
----
-
-⭐ Feel free to explore my repositories and database projects.
+- [LinkedIn](https://www.linkedin.com/in/agung-aribowo-b24a8bb7/)
+- [Email](mailto:agung.aribowo@gmail.com)
