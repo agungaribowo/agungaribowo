@@ -20,7 +20,7 @@ I enjoy figuring out why a query is slow, why two datasets don't match, or how t
 
 I'm building three practical case studies using synthetic data. They are currently undergoing final validation.
 
-- **Oracle SQL & PL/SQL Performance Tuning** — A retail transaction dataset, ten query-rewrite cases, index strategies, execution plans and bulk PL/SQL processing. Portable semantic checks have passed; Oracle performance measurement is pending.
+- **Oracle SQL & PL/SQL Performance Tuning** — A retail transaction dataset, ten query-rewrite cases, index strategies, execution plans and bulk PL/SQL processing. Verified on Oracle 19c with one million orders and three million item rows: all ten query pairs returned equivalent results, and the PL/SQL summary reconciled with zero differences.
 - **SQL Response Evaluation Benchmark** — One hundred SQL tasks with reference queries, expected results and an evaluation rubric. The reference results have been checked against a portable database fixture; Oracle and real model evaluation are pending.
 - **Annotation Quality Control** — An Indonesian sentiment classification dataset with 300 synthetic examples, a Label Studio interface and Python validation tools for detecting labeling and export errors. Automated checks have passed on deliberately injected defects.
 
