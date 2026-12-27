@@ -18,13 +18,13 @@ I enjoy figuring out why a query is slow, why two datasets don't match, or how t
 
 ## Portfolio projects
 
-I'm building three practical case studies using synthetic data. They are currently undergoing final validation.
+I've developed three AI-assisted case studies using synthetic data, with local database and annotation-tool verification.
 
 - **Oracle SQL & PL/SQL Performance Tuning** — A retail transaction dataset, ten query-rewrite cases, index strategies, execution plans and bulk PL/SQL processing. Verified on Oracle 19c with one million orders and three million item rows: all ten query pairs returned equivalent results, and the PL/SQL summary reconciled with zero differences.
-- **SQL Response Evaluation Benchmark** — One hundred SQL tasks with reference queries, expected results and an evaluation rubric. The reference results have been checked against a portable database fixture; Oracle and real model evaluation are pending.
-- **Annotation Quality Control** — An Indonesian sentiment classification dataset with 300 synthetic examples, a Label Studio interface and Python validation tools for detecting labeling and export errors. Automated checks have passed on deliberately injected defects.
+- **SQL Response Evaluation Benchmark** — One hundred SQL tasks with reference queries, expected results and an evaluation rubric. All 100 reference queries passed on Oracle 19c, with 720 exact result rows. The 100 tasks also round-tripped through Label Studio; real model evaluation is not claimed.
+- **Annotation Quality Control** — An Indonesian sentiment classification dataset with 300 synthetic examples, a Label Studio interface and Python validation tools for detecting labeling and export errors. 300 synthetic control annotations round-tripped through Label Studio 1.23.2 and passed QC with zero issues; seven deliberately seeded defects were detected separately.
 
-These are independent, AI-assisted portfolio projects, not client deliverables. No confidential production data is used. I'll add repository links once the final checks are complete.
+These are independent, AI-assisted portfolio projects, not client deliverables. No confidential production data is used. Repository links will be added after publication review.
 
 ## Projects I'm interested in
 
