@@ -20,11 +20,11 @@ I enjoy figuring out why a query is slow, why two datasets don't match, or how t
 
 I've developed three AI-assisted case studies using synthetic data, with local database and annotation-tool verification.
 
-- **Oracle SQL & PL/SQL Performance Tuning** — A retail transaction dataset, ten query-rewrite cases, index strategies, execution plans and bulk PL/SQL processing. Verified on Oracle 19c with one million orders and three million item rows: all ten query pairs returned equivalent results, and the PL/SQL summary reconciled with zero differences.
-- **SQL Response Evaluation Benchmark** — One hundred SQL tasks with reference queries, expected results and an evaluation rubric. All 100 reference queries passed on Oracle 19c, with 720 exact result rows. The 100 tasks also round-tripped through Label Studio; real model evaluation is not claimed.
-- **Annotation Quality Control** — An Indonesian sentiment classification dataset with 300 synthetic examples, a Label Studio interface and Python validation tools for detecting labeling and export errors. 300 synthetic control annotations round-tripped through Label Studio 1.23.2 and passed QC with zero issues; seven deliberately seeded defects were detected separately.
+- **[Oracle SQL & PL/SQL Performance Tuning](https://github.com/agungaribowo/sql-ai-portfolio/tree/main/oracle-sql-performance-tuning)** — A retail transaction dataset, ten query-rewrite cases, index strategies, execution plans and bulk PL/SQL processing. Verified on Oracle 19c with one million orders and three million item rows: all ten query pairs returned equivalent results, and the PL/SQL summary reconciled with zero differences.
+- **[SQL Response Evaluation Benchmark](https://github.com/agungaribowo/sql-ai-portfolio/tree/main/sql-response-evaluation)** — One hundred SQL tasks with reference queries, expected results and an evaluation rubric. All 100 reference queries passed on Oracle 19c, with 720 exact result rows. The 100 tasks also round-tripped through Label Studio; real model evaluation is not claimed.
+- **[Annotation Quality Control](https://github.com/agungaribowo/sql-ai-portfolio/tree/main/annotation-quality-control)** — An Indonesian sentiment classification dataset with 300 synthetic examples, a Label Studio interface and Python validation tools for detecting labeling and export errors. 300 synthetic control annotations round-tripped through Label Studio 1.23.2 and passed QC with zero issues; seven deliberately seeded defects were detected separately.
 
-These are independent, AI-assisted portfolio projects, not client deliverables. No confidential production data is used. Repository links will be added after publication review.
+These are independent, AI-assisted portfolio projects, not client deliverables. No confidential production data is used. [View the SQL & AI Evaluation portfolio on GitHub](https://github.com/agungaribowo/sql-ai-portfolio).
 
 ## Projects I'm interested in
 
